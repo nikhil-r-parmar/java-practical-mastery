@@ -10,6 +10,12 @@ public class ForEach {
         for(int mark : marks) {
             System.out.println(mark);
         }
+
+        int total = 0;
+        for(int mark : marks) {
+            total += mark;
+        }
+        System.out.println("\nTotal Marks: " + total);
     
     }
 }
