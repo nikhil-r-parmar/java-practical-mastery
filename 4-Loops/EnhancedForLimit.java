@@ -4,7 +4,10 @@
 
 public class EnhancedForLimit {
     public static void main(String[] args) {
+        int[] marks = {40, 50, 60, 70};
+
         
+
     }
     
 }
