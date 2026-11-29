@@ -10,10 +10,19 @@ public class EnhancedForLimit {
             mark += 5;
         }
 
+        System.out.println("After changing enhanced loop variable:");
         for(int i=0; i<marks.length; i++) {
             System.out.println(marks[i]);
         }
 
+        for(int i=0; i<marks.length; i++) {
+            marks[i] += 5;
+        }
+
+        System.out.println("\nAfter updating actual array:");
+        for(int mark : marks) {
+            System.out.println(mark);
+        }
 
     }
     
