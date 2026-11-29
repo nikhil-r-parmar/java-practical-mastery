@@ -4,5 +4,6 @@
 
 
 public class ForEach {
+    int[] marks = {12, 25, 30, 18, 45};
     
 }
