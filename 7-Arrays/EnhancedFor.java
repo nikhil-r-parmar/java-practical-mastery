@@ -5,6 +5,11 @@
 
 public class EnhancedFor {
     public static void main(String[] args) {
-        
+        int[][] marks = {
+            {70, 80, 90},
+            {60, 75, 85},
+            {95, 88, 92}
+        };
+
     }
 }
