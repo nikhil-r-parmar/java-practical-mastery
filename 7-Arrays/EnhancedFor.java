@@ -19,5 +19,14 @@ public class EnhancedFor {
             System.out.println();
         }
 
+        int sum = 0;
+        for(int[] mark1 : marks) {
+            for(int mark2 : mark1) {
+                sum += mark2;
+            }
+        }
+
+        System.out.println("\nTotal Marks: " + sum);
+
     }
 }
