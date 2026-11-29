@@ -16,6 +16,12 @@ public class ForEach {
             total += mark;
         }
         System.out.println("\nTotal Marks: " + total);
+
+        for(int i=0; i<marks.length; i++) {
+            if(marks[i] == 30) {
+                System.out.println("\nIndex Position of 30: " + i);
+            }
+        }
     
     }
 }
