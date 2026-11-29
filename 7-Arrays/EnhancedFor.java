@@ -1,0 +1,10 @@
+
+// A teacher stores marks of three students across three subjects in a 2D array.
+
+// Write a Java program to display all marks and calculate the total using nested enhanced for loops.
+
+public class EnhancedFor {
+    public static void main(String[] args) {
+        
+    }
+}
