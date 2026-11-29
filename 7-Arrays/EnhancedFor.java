@@ -11,5 +11,13 @@ public class EnhancedFor {
             {95, 88, 92}
         };
 
+        System.out.println("Student Marks: ");
+        for(int[] mark1 : marks) {
+            for (int mark2 : mark1) {
+                System.out.print(mark2 + " ");
+            }
+            System.out.println();
+        }
+
     }
 }
