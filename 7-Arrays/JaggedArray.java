@@ -8,9 +8,18 @@ public class JaggedArray {
    public static void main(String[] args)  {
     int[][] marks = new int[3][];
 
-    marks[0] = new int[]{70, 80};
-    marks[1] = new int[]{60, 75, 85};
-    marks[2] = new int[]{95};
+    marks[0] = new int[2];
+    marks[1] = new int[3];
+    marks[2] = new int[1];
+
+    marks[0][0] = 70;
+    marks[0][1] = 80;
+    
+    marks[1][0] = 60;
+    marks[1][1] = 75;
+    marks[1][2] = 85;
+
+    marks[2][0] = 95;
 
     System.out.println("Student 1 Subjects: " + marks[0].length);
     System.out.println("Student 2 Subjects: " + marks[1].length);
