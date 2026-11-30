@@ -21,9 +21,9 @@ public class JaggedArray {
 
     marks[2][0] = 95;
 
-    System.out.println("Student 1 Subjects: " + marks[0].length);
-    System.out.println("Student 2 Subjects: " + marks[1].length);
-    System.out.println("Student 3 Subjects: " + marks[2].length);
+    for(int i=0; i<marks.length; i++) {
+        System.out.println("Student " + (i+1) + " Subjects: " + marks[i].length);
+    }
 
    }
 }
