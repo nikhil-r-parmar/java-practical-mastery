@@ -1,6 +1,16 @@
 
 // A jagged array is a 2D array where each row can have dufferent length.
 
+// A teacher stores marks for three students. Each student has a different number of subjects.
+// Create a jagged integer array and assign the marks.
+
 public class JaggedArray {
-    
+   public static void main(String[] args)  {
+    int[][] marks = {
+        {70, 80},
+        {60, 75, 85},
+        {95}
+    };
+
+   }
 }
