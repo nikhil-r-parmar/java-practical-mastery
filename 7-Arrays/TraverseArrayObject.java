@@ -8,6 +8,7 @@ class Student {
 
 public class TraverseArrayObject {
     public static void main(String[] args) {
+        Student[] students = new Student[4];
 
     }
 }
