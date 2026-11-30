@@ -6,12 +6,11 @@
 
 public class JaggedArray {
    public static void main(String[] args)  {
-    int[] marks = new int[3];
-    
-        {70, 80},
-        {60, 75, 85},
-        {95}
-    };
+    int[][] marks = new int[3][];
+
+    marks[0] = new int[]{70, 80};
+    marks[1] = new int[]{60, 75, 85};
+    marks[2] = new int[]{95};
 
     System.out.println("Student 1 Subjects: " + marks[0].length);
     System.out.println("Student 2 Subjects: " + marks[1].length);
