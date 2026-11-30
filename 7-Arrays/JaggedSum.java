@@ -15,7 +15,16 @@ public class JaggedSum {
         marks[1][1] = 75;
         marks[1][2] = 85;
 
-        marks[2][0] = 70;
+        marks[2][0] = 95;
+
+        for(int i=0; i<marks.length; i++) {
+            System.out.print("\nStudent " + (i+1) + " Total: ");
+            int sum = 0;
+            for(int j=0; j<marks[i].length; j++) {
+                sum += marks[i][j];
+            }
+            System.out.print(sum);
+        }
 
 
     }
