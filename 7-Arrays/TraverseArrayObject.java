@@ -18,14 +18,22 @@ public class TraverseArrayObject {
         students[0].rollNo = 101; 
         students[0].marks = 85;
 
-        students[2].rollNo = 102;
-        students[2].marks = 90;
+        students[1].rollNo = 102;
+        students[1].marks = 90;
 
-        students[3].rollNo = 103;
-        students[3].marks = 78;
+        students[2].rollNo = 103;
+        students[2].marks = 78;
 
-        students[4].rollNo = 104;
-        students[4].marks = 95;
+        students[3].rollNo = 104;
+        students[3].marks = 95;
+
+
+        int sum = 0;
+        for (int i=0; i<students.length; i++) {
+            System.out.println("Roll No: " + students[i].rollNo + ", Marks: " + students[i].marks);
+            sum += students[i].marks;
+        }
+        System.out.println("Total Marks: " + sum);
 
     }
 }
