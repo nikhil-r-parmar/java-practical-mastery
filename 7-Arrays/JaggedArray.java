@@ -6,7 +6,8 @@
 
 public class JaggedArray {
    public static void main(String[] args)  {
-    int[][] marks = {
+    int[] marks = new int[3];
+    
         {70, 80},
         {60, 75, 85},
         {95}
