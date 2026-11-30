@@ -13,5 +13,21 @@ public class CalculateTotal3D {
                 {75, 88}
             }
         };
+
+        for(int i=0; i<marks.length; i++) {
+            int sum = 0;
+            System.out.println("\nClass " + (i+1) + ": ");
+
+            for(int j=0; j<marks[i].length; j++){
+                System.out.println("Number of Subjects: " + marks[i][j].length);
+                System.out.print("Student " + (j+1) + ": ");
+
+                for(int k=0; k<marks[i][j].length; k++) {
+                    sum += marks[i][j][k];
+
+                }
+                System.out.println(sum);
+            }
+        }
     }
 }
