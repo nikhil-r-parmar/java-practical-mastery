@@ -18,5 +18,14 @@ public class TraverseJagged {
 
         marks[2][0] = 95;
 
+        for(int i=0; i<marks.length; i++) {
+
+            System.out.print("\nStudent " + (i+1) + ": ");
+            for(int j=0; j<marks[i].length; j++) {
+                System.out.print(marks[i][j] + " ");
+
+            }
+        }
+
     }
 }
