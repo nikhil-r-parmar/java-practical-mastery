@@ -22,5 +22,10 @@ public class UnderstandingFixedSize {
         System.out.println("Old Array Length: " + marks.length); 
         System.out.println("New Array Length: " + newMarks.length); 
 
+        System.out.println("\nUpdated Marks:");
+        for(int i=0; i<newMarks.length; i++) {
+            System.out.println(newMarks[i]);
+        }
+
     }
 }
