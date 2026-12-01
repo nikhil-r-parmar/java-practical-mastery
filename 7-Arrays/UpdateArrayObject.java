@@ -4,6 +4,10 @@
 class Student {
     int rollNo;
     int marks;
+
+    public void addBonus(int bonus) {
+        marks += 10;
+    }
 }
 
 public class UpdateArrayObject {
