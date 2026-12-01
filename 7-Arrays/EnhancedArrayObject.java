@@ -27,8 +27,8 @@ public class EnhancedArrayObject {
             student.marks += 5;
         }
 
-        for(int i=0; i<students.length; i++) {
-            System.out.println(students[i].marks);
+        for(Student student : students) {
+            System.out.println("Roll No: " + (student.rollNo) + ", Marks: " + student.marks);
         }
 
     }
