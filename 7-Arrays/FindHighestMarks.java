@@ -26,5 +26,16 @@ public class FindHighestMarks {
         students[3].rollNo = 104;
         students[3].marks = 88;
 
+        int higgestRollNo = 0, higgest = 0;
+        System.out.println("Highest Marks Student: ");
+        for (Student student : students) {
+            if (higgest < student.marks) {
+                higgest = student.marks;
+                higgestRollNo = student.rollNo;
+            }
+        }
+        System.out.println("Roll No: " + higgestRollNo);
+        System.out.println("Marks: " + higgest);
+
     }
 }
