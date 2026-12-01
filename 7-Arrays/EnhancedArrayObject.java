@@ -23,6 +23,10 @@ public class EnhancedArrayObject {
         students[2].rollNo = 103;
         students[2].marks = 90;
 
+        for(Student student : students) {
+            student.marks += 5;
+        }
+
         for(int i=0; i<students.length; i++) {
             System.out.println(students[i].marks);
         }
