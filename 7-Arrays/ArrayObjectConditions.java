@@ -26,5 +26,15 @@ public class ArrayObjectConditions {
         students[3].rollNo = 104;
         students[3].marks = 38;
 
+        for (Student student : students) {
+            String status = "FAIL";
+
+            if (student.marks >= 40) {
+                status = "PASS";
+            }
+
+            System.out.println("Roll No: " + (student.rollNo) + ", Status: " + status);
+        }
+
     }
 }
