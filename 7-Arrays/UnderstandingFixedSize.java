@@ -5,6 +5,10 @@
 
 public class UnderstandingFixedSize {
     public static void main(String[] args) {
-        
+        int[] marks = new int[3]
+        marks[0] = 70;
+        marks[1] = 80;
+        marks[2] = 90;
+
     }
 }
