@@ -10,5 +10,7 @@ public class UnderstandingFixedSize {
         marks[1] = 80;
         marks[2] = 90;
 
+        int[] newMarks = new int[5];
+
     }
 }
