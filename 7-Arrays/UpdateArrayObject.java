@@ -26,6 +26,12 @@ public class UpdateArrayObject {
         students[2].rollNo = 103;
         students[2].marks = 90;
 
+        for(Student student : students) {
+            if (student.rollNo == 102) {
+
+            }
+        }
+
  
     }
 }
