@@ -32,6 +32,9 @@ public class UpdateArrayObject {
             }
         }
 
+        for(Student student : students) {
+            System.out.println("Roll No: " + (student.rollNo) + ", Marks: " + student.marks);
+        }
  
     }
 }
