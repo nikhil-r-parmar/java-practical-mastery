@@ -24,7 +24,7 @@ public class ArrayObjectConditions {
         students[2].marks = 40;
 
         students[3].rollNo = 104;
-        students[3].marks = 38;
+        students[3].marks = 28;
 
         int passed = 0;
         for (Student student : students) {
