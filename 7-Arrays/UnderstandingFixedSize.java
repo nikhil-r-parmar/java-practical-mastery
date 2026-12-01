@@ -5,7 +5,7 @@
 
 public class UnderstandingFixedSize {
     public static void main(String[] args) {
-        int[] marks = new int[3]
+        int[] marks = new int[3];
         marks[0] = 70;
         marks[1] = 80;
         marks[2] = 90;
@@ -18,6 +18,9 @@ public class UnderstandingFixedSize {
 
         newMarks[3] = 85;
         newMarks[4] = 95;
+
+        System.out.println("Old Array Length: " + marks.length); 
+        System.out.println("New Array Length: " + newMarks.length); 
 
     }
 }
