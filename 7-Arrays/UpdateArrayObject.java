@@ -5,7 +5,7 @@ class Student {
     int rollNo;
     int marks;
 
-    public void addBonus(int bonus) {
+    public void addBonus() {
         marks += 10;
     }
 }
@@ -28,7 +28,7 @@ public class UpdateArrayObject {
 
         for(Student student : students) {
             if (student.rollNo == 102) {
-
+                student.addBonus();
             }
         }
 
