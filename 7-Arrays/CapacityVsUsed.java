@@ -18,7 +18,7 @@ public class CapacityVsUsed {
 
         System.out.println("\n\nAverage Marks: " + (sum/count));
 
-        marks[count+1] = 80;
+        marks[count] = 80;
         count++;
 
         System.out.println("\nAfter Adding New Marks: ");
@@ -26,6 +26,6 @@ public class CapacityVsUsed {
             System.out.print(marks[i] + " ");
             sum += marks[i];
         }
-        System.out.println("Used Elements: " + count);
+        System.out.println("\nUsed Elements: " + count);
     }
 }
