@@ -6,22 +6,38 @@ public class InsertionDeletion {
         int[] marks = {70, 80, 90, 100, 0};
         int count = 4;
 
-        // for(int i=0; i<marks.length; i++) {
-        //     System.out.print(marks[i] + " ");
-        // }
+        // Insertion 85 at index 2
 
         int moved = 0;
-        int last = marks[marks.length-2];
+        int last = marks[count-1];
         for(int i=2; i<count; i++) {         
             marks[i+1] = marks[i];
             marks[2] = 85;   
             moved++;
         }
         count++;
-        marks[marks.length-1] = last;
-        
+        marks[count-1] = last;
 
         System.out.println("After Insertion:");
+        for(int i=0; i<count; i++) {
+            System.out.print(marks[i] + " ");
+        }
+        System.out.println("\nElements Moves During Insertion: " + moved);
+
+
+
+        // Delete the element at index 1
+
+        moved = 0;
+        last = marks[count-1];
+        for(int i=1; i<count-1; i++) {
+            marks[i] = marks[i+1];
+            moved++;
+        }
+        count--;
+        marks[count-1] = last;
+
+        System.out.println("\nAfter Insertion:");
         for(int i=0; i<count; i++) {
             System.out.print(marks[i] + " ");
         }
