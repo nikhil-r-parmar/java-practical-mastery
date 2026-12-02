@@ -25,5 +25,9 @@ public class FinalArray {
 
         int count = 3;
 
+        System.out.println("Array Capacity: " + students.length);
+        System.out.println("Used Elements: " + count);
+
+
     }
 }
