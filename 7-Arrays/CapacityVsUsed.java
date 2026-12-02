@@ -17,5 +17,8 @@ public class CapacityVsUsed {
         }
 
         System.out.println("\n\nAverage Marks: " + (sum/count));
+
+        marks[count+1] = 80;
+        count++;
     }
 }
