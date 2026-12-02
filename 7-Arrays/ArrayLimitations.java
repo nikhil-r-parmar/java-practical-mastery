@@ -14,5 +14,10 @@ public class ArrayLimitations {
         for(int i=0; i<count; i++) {
             System.out.print(employeeIds[i] + " ");
         }
+
+        System.out.println("\n\nArray Limitation: ");
+        System.out.println("The array has a fixed size");
+        System.out.println((employeeIds.length - count) + " positions are currently unused");
+        System.out.println("Increasing capacity requires creating another array.");;
     }
 }
