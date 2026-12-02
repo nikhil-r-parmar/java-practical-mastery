@@ -6,5 +6,8 @@ public class ArrayLimitations {
         int[] employeeIds = {101, 102, 103, 0, 0, 0};
         int count = 3;
 
+        System.out.println("Array Capacity: " + employeeIds.length);
+        System.out.println("Used Positions: " + count);
+        System.out.println("Unused Positions: " + (employeeIds.length - count));
     }
 }
