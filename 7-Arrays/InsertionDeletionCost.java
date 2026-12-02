@@ -26,7 +26,6 @@ public class InsertionDeletionCost {
 
 
         shifted=0;
-        System.out.println(count);
         for(int i=2; i<count-1; i++) {
             employeeIds[i] = employeeIds[i+1];
             shifted++;
@@ -34,10 +33,10 @@ public class InsertionDeletionCost {
         count--;
 
 
-        System.out.println("\nAfter Insertion:");
+        System.out.println("\nAfter Deletion:");
         for(int i=0; i<count; i++) {
             System.out.print(employeeIds[i] + " ");
         }
-        System.out.println("\nInsertion Shifts: " + shifted);
+        System.out.println("\nDeletion Shifts: " + shifted);
     }
 }
