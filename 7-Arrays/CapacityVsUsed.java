@@ -20,5 +20,12 @@ public class CapacityVsUsed {
 
         marks[count+1] = 80;
         count++;
+
+        System.out.println("\nAfter Adding New Marks: ");
+        for(int i=0; i<count; i++) {
+            System.out.print(marks[i] + " ");
+            sum += marks[i];
+        }
+        System.out.println("Used Elements: " + count);
     }
 }
