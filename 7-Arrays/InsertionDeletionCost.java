@@ -3,6 +3,7 @@
 
 public class InsertionDeletionCost {
     public static void main(String[] args) {
-        
+        int[] employeeIds = {101, 102, 103, 104, 0, 0};
+        int count = 4;
     }
 }
