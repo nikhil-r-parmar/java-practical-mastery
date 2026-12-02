@@ -9,9 +9,13 @@ public class CapacityVsUsed {
         System.out.println("Array Capacity: " + marks.length);
         System.out.println("Used Elements: " + count);
 
+        int sum = 0;
         System.out.println("\nCurrent Marks: ");
         for(int i=0; i<count; i++) {
             System.out.print(marks[i] + " ");
+            sum += marks[i];
         }
+
+        System.out.println("\n\nAverage Marks: " + (sum/count));
     }
 }
