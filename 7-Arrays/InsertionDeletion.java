@@ -37,10 +37,10 @@ public class InsertionDeletion {
         count--;
         marks[count-1] = last;
 
-        System.out.println("\nAfter Insertion:");
+        System.out.println("\nAfter Deletion:");
         for(int i=0; i<count; i++) {
             System.out.print(marks[i] + " ");
         }
-        System.out.println("\nElements Moves During Insertion: " + moved);
+        System.out.println("\nElements Moves During Deletion: " + moved);
     }
 }
