@@ -29,5 +29,10 @@ public class FinalArray {
         System.out.println("Used Elements: " + count);
 
 
+        for(Student s : students) {
+            s.marks += 5;
+        }
+
+
     }
 }
