@@ -8,6 +8,7 @@ class Student {
 
 public class FinalArray {
     public static void main(String[] args) {
+        Student[] students = new Student[5];
 
     }
 }
