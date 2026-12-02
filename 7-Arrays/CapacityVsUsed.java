@@ -3,6 +3,7 @@
 
 public class CapacityVsUsed {
     public static void main(String[] args) {
-        
+        int[] marks = {65, 75, 85, 95, 0, 0};
+        int count = 4;
     }
 }
