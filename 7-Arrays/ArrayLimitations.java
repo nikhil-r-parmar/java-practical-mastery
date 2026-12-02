@@ -9,5 +9,10 @@ public class ArrayLimitations {
         System.out.println("Array Capacity: " + employeeIds.length);
         System.out.println("Used Positions: " + count);
         System.out.println("Unused Positions: " + (employeeIds.length - count));
+
+        System.out.println("\nEmployee IDs: ");
+        for(int i=0; i<count; i++) {
+            System.out.print(employeeIds[i] + " ");
+        }
     }
 }
