@@ -30,7 +30,9 @@ public class FinalArray {
 
 
         for(Student s : students) {
-            s.marks += 5;
+            if(s != null) {
+                s.marks += 5;
+            }
         }
 
 
