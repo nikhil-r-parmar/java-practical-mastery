@@ -10,19 +10,21 @@ public class InsertionDeletion {
         //     System.out.print(marks[i] + " ");
         // }
 
+        int moved = 0;
         int last = marks[marks.length-2];
         for(int i=2; i<count; i++) {         
             marks[i+1] = marks[i];
             marks[2] = 85;   
+            moved++;
         }
         count++;
         marks[marks.length-1] = last;
         
 
-        System.out.println("After Insertion:")
+        System.out.println("After Insertion:");
         for(int i=0; i<count; i++) {
             System.out.print(marks[i] + " ");
         }
-        System.out.println();
+        System.out.println("\nElements Moves During Insertion: " + moved);
     }
 }
