@@ -3,6 +3,7 @@
 
 public class InsertionDeletion {
     public static void main(String[] args) {
-        
+        int[] marks = {70, 80, 90, 100, 0};
+        int count = 4;
     }
 }
