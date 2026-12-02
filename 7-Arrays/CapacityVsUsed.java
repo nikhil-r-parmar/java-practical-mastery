@@ -8,5 +8,10 @@ public class CapacityVsUsed {
 
         System.out.println("Array Capacity: " + marks.length);
         System.out.println("Used Elements: " + count);
+
+        System.out.println("\nCurrent Marks: ");
+        for(int i=0; i<count; i++) {
+            System.out.print(marks[i] + " ");
+        }
     }
 }
