@@ -35,6 +35,11 @@ public class FinalArray {
             }
         }
 
+        System.out.println("\nAfter Bonus: ");
+        for(int i=0; i<count; i++) {
+            System.out.println(students[i].rollNo + " " + students[i].marks);
+        }
+
 
     }
 }
