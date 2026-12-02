@@ -5,5 +5,24 @@ public class InsertionDeletion {
     public static void main(String[] args) {
         int[] marks = {70, 80, 90, 100, 0};
         int count = 4;
+
+        // for(int i=0; i<marks.length; i++) {
+        //     System.out.print(marks[i] + " ");
+        // }
+
+        int last = marks[marks.length-2];
+        for(int i=2; i<count; i++) {         
+            marks[i+1] = marks[i];
+            marks[2] = 85;   
+        }
+        count++;
+        marks[marks.length-1] = last;
+        
+
+        System.out.println("After Insertion:")
+        for(int i=0; i<count; i++) {
+            System.out.print(marks[i] + " ");
+        }
+        System.out.println();
     }
 }
