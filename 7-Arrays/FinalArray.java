@@ -41,5 +41,21 @@ public class FinalArray {
         }
 
 
+        students[count] = new Student();
+        count++;
+        System.out.println(students[count-1].marks);
+        for(int i=count-1; i>2; i--) {
+            students[i] = students[i-1];
+            // System.out.println(students[i-1].rollNo);
+        }
+        students[1].rollNo = 104;
+        students[1].marks = 85;
+
+        System.out.println("\nAfter Bonus: ");
+        for(int i=0; i<count; i++) {
+            System.out.println(students[i].rollNo + " " + students[i].marks);
+        }
+
+
     }
 }
