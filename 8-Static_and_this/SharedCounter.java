@@ -20,5 +20,15 @@ public class SharedCounter {
         b2.bookId = 102;
         b3.bookId = 103;
 
+        System.out.println("Book ID: " + b1.bookId);
+        System.out.println("Book ID: " + b2.bookId);
+        System.out.println("Book ID: " + b3.bookId);
+
+        b1.registerBook();
+        b2.registerBook();
+        b3.registerBook();
+
+        System.out.println("\nTotal Registered Books: " + Book.totalBook);
+
     }
 }
