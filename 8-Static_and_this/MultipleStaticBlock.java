@@ -14,6 +14,8 @@ class Company {
         System.out.println("Second Static Block");
         totalBranches = 10;
     }
+
+    //Both static blocks execute in their written order, once during class initialization.
 }
 
 public class MultipleStaticBlock {
