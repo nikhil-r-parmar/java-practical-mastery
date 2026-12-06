@@ -8,8 +8,15 @@ class Employee {
 
 public class StaticAndDefault {
     public static void main(String[] args) {
-        
+
         System.out.println("Default Company Code: " + Employee.companyCode);
+
+        Employee emp1 = new Employee();
+        Employee emp2 = new Employee();
+
+        System.out.println("\nDefault Salaries: ");
+        System.out.println("Employee 1: " + emp1.salary);
+        System.out.println("Employee 2: " + emp2.salary);
 
     }
 }
