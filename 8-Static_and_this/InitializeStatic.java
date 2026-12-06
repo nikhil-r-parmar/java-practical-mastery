@@ -14,6 +14,10 @@ public class InitializeStatic {
         System.out.println("Main Method Started");
         System.out.println("School Code: " + School.schoolCode);
         
+        School s1 = new School();
+        School s2 = new School();
+
+        System.out.println("School Code: " + School.schoolCode);
 
     }
 }
