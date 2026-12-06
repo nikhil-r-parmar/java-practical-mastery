@@ -21,6 +21,11 @@ public class MultipleStaticBlock {
         System.out.println("Main Method Started");
         System.out.println("Company Code: " + Company.companyCode);
         System.out.println("Total Branches: " + Company.totalBranches);
+
+        Company c1 = new Company();
+        Company c2 = new Company();
+
+        System.out.println("Objects Created");
         
     }
 }
