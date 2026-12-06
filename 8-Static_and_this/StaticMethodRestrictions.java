@@ -6,6 +6,8 @@ class Student {
     int marks;
 
     static void displaySchoolCode() {
+        // static method directly access school code but not marks because marks is not declared as static and it requires class object to access it.
+
         System.out.println("School Code: " + schoolCode);
     }
 }
@@ -17,6 +19,10 @@ public class StaticMethodRestrictions {
 
         s1.marks = 75;
         s2.marks = 90;
+
+        Student.displaySchoolCode();
+        System.out.println("Student 1 Marks: " + s1.marks);
+        System.out.println("Student 2 Marks: " + s2.marks);
 
     }
 }
