@@ -12,6 +12,11 @@ class Student {
 
 public class StaticMethodRestrictions {
     public static void main(String[] args) {
+        Student s1 = new Student();
+        Student s2 = new Student();
+
+        s1.marks = 75;
+        s2.marks = 90;
 
     }
 }
