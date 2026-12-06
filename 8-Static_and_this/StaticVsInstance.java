@@ -14,6 +14,18 @@ class Employee {
 
 public class StaticVsInstance {
     public static void main(String[] args) {
+        Employee e1 = new Employee();
+        Employee e2 = new Employee();
+        Employee e3 = new Employee();
+
+        e1.employeeId = 201;
+        e1.salary = 25000;
+
+        e2.employeeId = 202;
+        e2.salary = 25000;
+
+        e3.employeeId = 203;
+        e3.salary = 25000;
 
     }
 }
