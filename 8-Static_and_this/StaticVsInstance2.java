@@ -23,5 +23,9 @@ public class StaticVsInstance2 {
         e1.salary = 25000;
         e2.salary = 35000;
 
+        Employee.displayComapanyCode();
+        e1.displaySalary();
+        e2.displaySalary();
+
     }
 }
