@@ -11,5 +11,10 @@ public class SharedVsIndividual {
         Student s1 = new Student();
         Student s2 = new Student();
         Student s3 = new Student();
+
+        s1.marks = 70;
+        s2.marks = 80;
+        s3.marks = 90;
+
     }
 }
