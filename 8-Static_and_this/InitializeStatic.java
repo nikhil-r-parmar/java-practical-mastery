@@ -11,6 +11,9 @@ class School {
 
 public class InitializeStatic {
     public static void main(String[] args) {
+        System.out.println("Main Method Started");
+        System.out.println("School Code: " + School.schoolCode);
+        
 
     }
 }
