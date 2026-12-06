@@ -3,6 +3,12 @@
 
 class School {
     static int schoolCode;
+
+    //The static block runs before main() because School is the class containing main. It runs only once.
+
+    // - Static block in the class containing main → runs before main.
+    // - Static block in another class → runs when that class is first actively used.
+
     static {
         System.out.println("Static Block Executed");
         schoolCode = 1500;
