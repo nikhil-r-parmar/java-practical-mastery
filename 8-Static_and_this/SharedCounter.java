@@ -11,7 +11,14 @@ class Book {
 }
 
 public class SharedCounter {
-    public static void main(String[] args)     {
+    public static void main(String[] args) {
+        Book b1 = new Book();
+        Book b2 = new Book();
+        Book b3 = new Book();
+
+        b1.bookId = 101;
+        b2.bookId = 102;
+        b3.bookId = 103;
 
     }
 }
