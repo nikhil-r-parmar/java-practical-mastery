@@ -18,6 +18,9 @@ class Company {
 
 public class MultipleStaticBlock {
     public static void main(String[] args) {
-
+        System.out.println("Main Method Started");
+        System.out.println("Company Code: " + Company.companyCode);
+        System.out.println("Total Branches: " + Company.totalBranches);
+        
     }
 }
