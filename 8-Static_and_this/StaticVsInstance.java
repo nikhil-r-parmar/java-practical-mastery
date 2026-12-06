@@ -22,10 +22,10 @@ public class StaticVsInstance {
         e1.salary = 25000;
 
         e2.employeeId = 202;
-        e2.salary = 25000;
+        e2.salary = 30000;
 
         e3.employeeId = 203;
-        e3.salary = 25000;
+        e3.salary = 35000;
 
     }
 }
