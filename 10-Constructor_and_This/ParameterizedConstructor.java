@@ -6,7 +6,15 @@ class Employee {
     int employeeId;
     int salary;
 
-    
+    Employee(int empid, int sal) {
+        employeeId = empid;
+        salary = sal;
+    }
+
+    public void displaySalary() {
+        System.out.println("Employee Id: " + employeeId);
+        System.out.println("Salary: " + salary);
+    }
 }
 
 public class ParameterizedConstructor {
