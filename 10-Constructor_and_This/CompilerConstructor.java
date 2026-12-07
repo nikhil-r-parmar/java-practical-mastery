@@ -22,5 +22,11 @@ public class CompilerConstructor {
 
         e.displayDetails();
         e2.displayDetails();
+
+        e.employeeId = 101;
+        e.salary = 25000;
+
+        e.displayDetails();
+
     }    
 }
