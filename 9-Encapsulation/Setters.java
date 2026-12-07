@@ -12,10 +12,17 @@ class Student {
             System.out.println("Invalid Marks");
         }
     }
+
+    public int getMarks() {
+        return marks;
+    }
 }
 
 public class Setters {
     public static void main(String[] args) {
+        Student s = new Student();
+        s.setmarks(85);
+        System.out.println("Marks: " + s.getMarks());
 
     }
 }
