@@ -23,7 +23,7 @@ public class ThisKeyword {
         Student s1 = new Student(101, 85);
         Student s2 = new Student(102, 90);
 
-        s2.displayDetails();
+        s1.displayDetails();
         s2.displayDetails();
         
     }
