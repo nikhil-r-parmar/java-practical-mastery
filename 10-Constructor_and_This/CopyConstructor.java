@@ -11,6 +11,17 @@ class Employee {
         employeeId = id;
         salary = amount;
     }
+
+    Employee(Employee emp) {
+        employeeId = emp.employeeId;
+        salary = emp.salary;
+    }
+
+    public void displayDetails() {
+        System.out.println("Employee ID: " + employeeId);
+        System.out.println("Salary: " + salary);
+    }
+
 }
 
 public class CopyConstructor {
