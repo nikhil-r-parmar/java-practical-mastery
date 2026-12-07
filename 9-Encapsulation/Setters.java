@@ -24,5 +24,8 @@ public class Setters {
         s.setmarks(85);
         System.out.println("Marks: " + s.getMarks());
 
+        s.setmarks(120);
+        System.out.println("Marks: " + s.getMarks());
+
     }
 }
