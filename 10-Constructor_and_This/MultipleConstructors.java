@@ -6,7 +6,20 @@ class Product {
     int productId;
     int price;
 
-    
+    Product() {
+        productId = 100;
+        price = 500;
+    }
+
+    Product(int id) {
+        productId = id;
+        price = 500;
+    }
+
+    Product(int id, int amount) {
+        productId = id;
+        price = amount;
+    }
 }
 
 public class MultipleConstructors {
