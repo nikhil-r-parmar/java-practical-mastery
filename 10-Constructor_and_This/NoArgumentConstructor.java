@@ -18,6 +18,11 @@ class Product {
 
 public class NoArgumentConstructor {
     public static void main(String[] args) {
+        Product p1 = new Product();
+        Product p2 = new Product();
+
+        p1.displayDetails();
+        p2.displayDetails();
         
     }
 }
