@@ -29,5 +29,8 @@ public class CopyConstructor {
         Employee e1 = new Employee(101, 25000);
         Employee e2 = new Employee(e1);
 
+        e1.displayDetails();
+        e2.displayDetails();
+
     }
 }
