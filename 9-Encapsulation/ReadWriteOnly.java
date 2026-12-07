@@ -22,7 +22,11 @@ class Student {
 }
 
 public class ReadWriteOnly {
-   public static void main(String[] args) {
-    
-   } 
+    public static void main(String[] args) {
+        Student s = new Student();
+        System.out.println("Roll Number: " + s.getRollNo());
+        s.setMarks(90);
+        s.setMarks(120);
+
+    } 
 }
