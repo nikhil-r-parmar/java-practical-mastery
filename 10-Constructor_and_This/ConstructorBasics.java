@@ -6,6 +6,16 @@
 // - It is used to initialize an object's data.
 // - Each new object gets its constructor executed.
 
+class Student {
+    int rollNo;
+    int marks;
+
+    Student() {
+        rollNo = 101;
+        marks = 85;
+    }
+}
+
 public class ConstructorBasics {
     public static void main(String[] args) {
         
