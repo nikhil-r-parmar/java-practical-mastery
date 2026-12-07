@@ -14,6 +14,11 @@ class Student {
         rollNo = 101;
         marks = 85;
     }
+
+    public void displayDetails() {
+        System.out.println("Roll Number: " + rollNo);
+        System.out.println("Marks: " + marks);
+    }
 }
 
 public class ConstructorBasics {
