@@ -34,6 +34,10 @@ class Employee {
 
 public class ConstructorValidation {
     public static void main(String[] args) {
+        Employee emp1 = new Employee(101, 2500);
+        Employee emp2 = new Employee(102, -500);
+
+        System.out.println("");
 
     }
 }
