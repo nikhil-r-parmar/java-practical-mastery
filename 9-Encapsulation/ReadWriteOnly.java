@@ -6,7 +6,19 @@
 class Student {
     private int rollNo = 101;
     private int marks = 80;
-    
+
+    public int getRollNo() {
+        return rollNo;
+    }
+
+    public void setMarks(int newMarks)  {
+        if(newMarks >= 0 && newMarks <= 100) {
+            marks = newMarks;
+        } else {
+            System.out.println("Invalid Marks");
+        }
+    }
+
 }
 
 public class ReadWriteOnly {
