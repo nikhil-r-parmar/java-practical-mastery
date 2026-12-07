@@ -18,6 +18,18 @@ class Employee {
         totalEmployees++;
     }
 
+    public int getEmpId() {
+        return employeeId;
+    }
+
+    public int getSalary() {
+        return salary;
+    }
+
+    public int getTotalEmp() {
+        return totalEmployees;
+    }
+
 }
 
 public class ConstructorValidation {
