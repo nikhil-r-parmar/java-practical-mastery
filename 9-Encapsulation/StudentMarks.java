@@ -10,6 +10,7 @@ class Student {
 
 public class StudentMarks {
     public static void main(String[] args) {
-        
+        Student s = new Student();
+        s.displayMarks();
     }
 }
