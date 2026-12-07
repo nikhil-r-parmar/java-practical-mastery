@@ -25,6 +25,11 @@ class Account {
 
 public class FullyEncapsuled {
     public static void main(String[] args) {
+        Account acc = new Account();
+
+        System.out.println("Account Number: " + acc.getAccountNumber());
+        acc.setBalance(8000);
+        System.out.println("Updated Balance: " + acc.getBalance());
 
     }
 }
