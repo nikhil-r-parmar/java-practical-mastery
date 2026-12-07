@@ -15,7 +15,7 @@ class Account {
 
 
     public void setBalance(int newBalance) {
-        if(newBalance < 0) {
+        if(newBalance > 0) {
             balance = newBalance;
         } else {
             System.out.println("Invalid Balance");
@@ -30,6 +30,9 @@ public class FullyEncapsuled {
         System.out.println("Account Number: " + acc.getAccountNumber());
         acc.setBalance(8000);
         System.out.println("Updated Balance: " + acc.getBalance());
+
+        acc.setBalance(-500);
+        System.out.println("Final Balance: " + acc.getBalance());
 
     }
 }
