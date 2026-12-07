@@ -11,6 +11,9 @@ class Student {
 
 public class Getters {
     public static void main(String[] args) {
+        Student s = new Student();
+
+        System.out.println("Student Marks: " + s.getMarks());
 
     }
 }
