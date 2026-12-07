@@ -26,7 +26,7 @@ class Employee {
         return salary;
     }
 
-    public int getTotalEmp() {
+    public static int getTotalEmp() {
         return totalEmployees;
     }
 
@@ -37,7 +37,12 @@ public class ConstructorValidation {
         Employee emp1 = new Employee(101, 2500);
         Employee emp2 = new Employee(102, -500);
 
-        System.out.println("");
+        System.out.println("Employee ID: " + emp1.getEmpId());
+        System.out.println("Salary: " + emp1.getSalary());
+        System.out.println("Employee ID: " + emp2.getEmpId());
+        System.out.println("Salary: " + emp2.getSalary());
+
+        System.out.println("\nTotal Employees: " + Employee.getTotalEmp());
 
     }
 }
