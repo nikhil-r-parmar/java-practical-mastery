@@ -32,5 +32,10 @@ public class CopyConstructor {
         e1.displayDetails();
         e2.displayDetails();
 
+        e2.salary = 35000;
+        System.out.println("\nAfter Updating Copy: ");
+        e1.displayDetails();
+        e2.displayDetails();
+
     }
 }
