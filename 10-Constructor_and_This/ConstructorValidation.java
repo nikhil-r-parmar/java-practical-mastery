@@ -5,6 +5,19 @@ class Employee {
     static int totalEmployees = 0;
     private int employeeId;
     private int salary;
+
+    Employee(int id, int sal) {
+        employeeId = id;
+
+        if (sal>=0) {
+            salary = sal;
+        } else {
+            System.out.println("Invalid Salary");
+        }
+
+        totalEmployees++;
+    }
+
 }
 
 public class ConstructorValidation {
