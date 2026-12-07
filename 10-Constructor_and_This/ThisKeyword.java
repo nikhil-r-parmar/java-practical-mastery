@@ -11,10 +11,20 @@ class Student {
         this.rollNo = rollNo;
         this.marks = marks;
     }
+
+    public void displayDetails() {
+        System.out.println("Student RollNO: " + rollNo);
+        System.out.println("Student Marks: " + marks);
+    }
 }
 
 public class ThisKeyword {
     public static void main(String[] args) {
+        Student s1 = new Student(101, 85);
+        Student s2 = new Student(102, 90);
+
+        s2.displayDetails();
+        s2.displayDetails();
         
     }
 }
