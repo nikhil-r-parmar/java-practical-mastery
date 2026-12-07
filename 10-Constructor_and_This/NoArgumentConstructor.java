@@ -5,7 +5,15 @@ class Product {
     int productId;
     int price;
 
-    
+    Product() {
+        productId = 501;
+        price = 1500;
+    }
+
+    public void displayDetails() {
+        System.out.println("Product Id: " + productId);
+        System.out.println("Price: " + price);
+    }
 }
 
 public class NoArgumentConstructor {
