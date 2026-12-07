@@ -20,10 +20,22 @@ class Product {
         productId = id;
         price = amount;
     }
+
+    public void displayDetails() {
+        System.out.println("Product ID: " + productId);
+        System.out.println("Price: " + price);
+    }
 }
 
 public class MultipleConstructors {
     public static void main(String[] args) {
+        Product p1 = new Product();
+        Product p2 = new Product(200);
+        Product p3 = new Product(300, 1500);
+
+        p1.displayDetails();
+        p2.displayDetails();
+        p3.displayDetails();
         
     }
 }
