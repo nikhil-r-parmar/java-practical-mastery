@@ -13,6 +13,14 @@ class Account {
         return balance;
     }
 
+
+    public void setBalance(int newBalance) {
+        if(newBalance < 0) {
+            balance = newBalance;
+        } else {
+            System.out.println("Invalid Balance");
+        }
+    }
 }
 
 public class FullyEncapsuled {
