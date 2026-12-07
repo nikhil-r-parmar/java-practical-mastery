@@ -19,6 +19,11 @@ class Employee {
 
 public class ParameterizedConstructor {
     public static void main(String[] args) {
+        Employee e1 = new Employee(101, 25000);
+        Employee e2 = new Employee(102, 35000);
+
+        e1.displaySalary();
+        e2.displaySalary();
         
     }
 }
