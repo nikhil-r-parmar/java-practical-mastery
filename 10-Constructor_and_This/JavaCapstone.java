@@ -19,6 +19,19 @@ class Employee {
     Employee(int employeeId, int salary) {
         this.employeeId = employeeId;
         this.salary = salary;
+        totalEmployees++;
+    }
+
+    public int getEmpId() {
+        return employeeId;
+    }
+
+    public int getSalary() {
+        return salary;
+    }
+
+    public static int getTotEmp() {
+        return totalEmployees;
     }
 
 }
