@@ -10,7 +10,7 @@ class Student {
     }
 
     Student(int rollNo) {
-        this(999, 80);
+        this(rollNo, 80);
     }
 
     Student(int rollNo, int marks) {
