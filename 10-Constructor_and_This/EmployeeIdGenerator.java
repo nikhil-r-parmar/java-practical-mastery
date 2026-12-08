@@ -15,6 +15,18 @@ class Employee {
         this.salary = salary;
         totalEmployees++;
     }
+
+    public int getEmpId() {
+        return employeeId;
+    }
+
+    public int getSalary() {
+        return salary;
+    }
+
+    public static int getTotEmp() {
+        return totalEmployees;
+    }
 }
 
 public class EmployeeIdGenerator {
