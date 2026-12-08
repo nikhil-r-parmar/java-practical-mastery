@@ -13,6 +13,10 @@ class Student {
         System.out.println("Marks:  " + marks);
     }
 
+    public void showResult() {
+        this.displayMarks();
+    }
+
 }
 
 public class ThisKeyword2 {
