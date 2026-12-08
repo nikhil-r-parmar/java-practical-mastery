@@ -17,6 +17,19 @@ class Student {
     Student(int rollNo, int marks) {
         this.rollNo = rollNo;
         this.marks = marks;
+        totalStudents++;
+    }
+
+    public int getRollNo() {
+        return rollNo;
+    }
+
+    public int getMarks() {
+        return marks;
+    }
+
+    public static int getTotStu() {
+        return totalStudents;
     }
 
 }
