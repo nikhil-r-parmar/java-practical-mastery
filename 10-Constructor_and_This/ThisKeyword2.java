@@ -2,7 +2,18 @@
 // You can use this to call another instance method belonging to the same object.
 // This makes it clear that the method being called belongs to the current object.
 
+class Student {
+    int marks;
 
+    Student(int marks) {
+        this.marks = marks;
+    }
+
+    public void displayMarks() {
+        System.out.println("Marks:  " + marks);
+    }
+
+}
 
 public class ThisKeyword2 {
     public static void main(String[] args) {
