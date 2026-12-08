@@ -9,7 +9,21 @@ class Employee {
     int employeeId;
     int salary;
 
-    
+    Employee() {
+        this.employeeId = 101;
+        this.salary = 25000;
+    }
+
+    Employee(int employeeId, int salary) {
+        this.employeeId = employeeId;
+        this.salary = salary;
+    }
+
+    public void displayDetails() {
+        System.out.println("Employee ID: " + employeeId);
+        System.out.println("Salary: " + salary);
+    }
+
 }
 
 public class ConstructorChain {
