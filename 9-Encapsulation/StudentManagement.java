@@ -8,8 +8,9 @@ class Student {
     private int marks;
 
     Student(int rollNo, int marks) {
-        rollNo = rollNo;
-        marks = marks;
+        this.rollNo = rollNo;
+        this.marks = marks;
+        totalStudents++;
     }
 
     public int getRollNo() {
