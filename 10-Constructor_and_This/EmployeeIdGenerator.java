@@ -44,5 +44,7 @@ public class EmployeeIdGenerator {
         System.out.println("Employee ID: " + e3.getEmpId());
         System.out.println("Salary: " + e3.getSalary());
 
+        System.out.println("Total Employees:" + Employee.getTotEmp());
+
     }
 }
