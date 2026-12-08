@@ -21,6 +21,11 @@ class Student {
 
 public class ThisKeyword2 {
     public static void main(String[] args) {
+        Student s1 = new Student(85);
+        Student s2 = new Student(45);
+
+        s1.showResult();
+        s2.showResult();
 
     }
 }
