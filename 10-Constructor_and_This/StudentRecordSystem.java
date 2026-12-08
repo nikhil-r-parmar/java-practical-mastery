@@ -7,7 +7,7 @@ class Student {
     private int marks;
 
     Student() {
-        this(75);
+        this(101, 75);
     }
 
     Student(int rollNo) {
@@ -36,6 +36,15 @@ class Student {
 
 public class StudentRecordSystem {
     public static void main(String[] args) {
-        
+        Student s1 = new Student();
+        Student s2 = new Student(102);
+        Student s3 = new Student(103, 95);
+
+        System.out.println("Student 1: " + s1.getRollNo() + ", " + s1.getMarks());
+        System.out.println("Student 2: " + s2.getRollNo() + ", " + s2.getMarks());
+        System.out.println("Student 3: " + s3.getRollNo() + ", " + s3.getMarks());
+
+        System.out.println("Total Students: " + Student.getTotStu());
+
     }
 }
