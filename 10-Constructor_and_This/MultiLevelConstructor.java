@@ -5,17 +5,17 @@ class Student {
     int rollNo;
     int marks;
 
-    Student(int rollNo, int marks) {
-        this.rollNo = rollNo;
-        this.marks = marks;
+    Student() {
+        this(101);
     }
 
     Student(int rollNo) {
-        this.rollNo = rollNo;
+        this(rollNo, 80);
     }
 
-    Student() {
-        this(101);
+    Student(int rollNo, int marks) {
+        this.rollNo = rollNo;
+        this.marks = marks;
     }
 
     public void displayDetails() {
