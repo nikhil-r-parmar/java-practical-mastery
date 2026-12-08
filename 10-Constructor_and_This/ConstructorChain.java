@@ -10,8 +10,7 @@ class Employee {
     int salary;
 
     Employee() {
-        this.employeeId = 101;
-        this.salary = 25000;
+        this(101, 25000);
     }
 
     Employee(int employeeId, int salary) {
