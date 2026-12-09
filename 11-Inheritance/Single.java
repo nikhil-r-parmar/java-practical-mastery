@@ -23,7 +23,7 @@ class Car extends Vehicle {
     private int numberOfDoors;
 
     public void setNoOfDoors(int doors) {
-        numberOfDoors = doors
+        numberOfDoors = doors;
     }
 
     public int getNoOfDoors() {
@@ -33,6 +33,15 @@ class Car extends Vehicle {
 
 public class Single {
     public static void main(String[] args) {
+
+        Car c = new Car();
+
+        c.setDetails("Toyota", 120);
+        c.setNoOfDoors(4);
+
+        System.out.println("Brand: " + c.getBrand());
+        System.out.println("Speed: " + c.getSpeed());
+        System.out.println("Number of Doors: " + c.getNoOfDoors());
         
     }
 }
