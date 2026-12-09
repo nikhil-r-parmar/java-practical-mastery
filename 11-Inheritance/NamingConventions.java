@@ -11,10 +11,21 @@ class Book {
         this.bookId = bookId;
         this.pageCount = pageCount;
     }
+
+    public int getBookId() {
+        return bookId;
+    }
+
+    public int getPageCount() {
+        return pageCount;
+    }
+
 }
 
 public class NamingConventions {
     public static void main(String[] args) {
+
+        
         
     }    
 }
