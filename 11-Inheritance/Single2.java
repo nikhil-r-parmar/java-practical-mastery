@@ -34,6 +34,14 @@ class Manager extends Employee {
 
 public class Single2 {
     public static void main(String[] args) {
+        Manager m = new Manager();
+
+        m.setDetails(501, 45000);
+        m.setDept("IT");
+
+        System.out.println("Employee ID: " + m.getEmpId());
+        System.out.println("Salary: " + m.getSalary());
+        System.out.println("Department: " + m.getDept());
         
     }
 }
