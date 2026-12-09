@@ -22,7 +22,7 @@ class Person {
 class Student extends Person {
     private int rollNo;
 
-    public void getRollNo(int rollNo) {
+    public void setRollNo(int rollNo) {
         this.rollNo = rollNo;
     }
 
@@ -32,7 +32,14 @@ class Student extends Person {
 }
 
 public class BasicExtends {
-   public static void main(String[] args) {
-    
+    public static void main(String[] args) {
+        Student s = new Student();
+        s.setDetails("Rahul", 19);
+        s.setRollNo(101);
+        
+        System.out.println("Name: " + s.getName());
+        System.out.println("Age: " + s.getAge());
+        System.out.println("Roll No: " + s.getRollNo());
+
    } 
 }
