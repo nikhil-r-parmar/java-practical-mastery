@@ -23,6 +23,8 @@ class Calculator {
 
 public class AnonymousObject {
     public static void main(String[] args) {
-        
+        System.out.println("Square: " + new Calculator().square(5));
+        System.out.println("Cube: " + new Calculator().cube(3));
+
     }
 }
