@@ -25,19 +25,19 @@ class StudentPrinter {
     String name;
     int marks;
 
-    StudentPrinter(String name, int marks) {
-        this.name = name;
-        this.marks = marks;
+    StudentPrinter(Student student) {
+        this.name = student.getName();
+        this.marks = student.getMarks();
     }
 
     public void displayStudent() {
-        System.out.println("\nStudent Name: " + new Student(name, marks).getName());
-        System.out.println("Student Marks: " + new Student(name, marks).getMarks());
+        System.out.println("\nStudent Name: " + name);
+        System.out.println("Student Marks: " + marks);
     }
 }
 
 public class AnonymousObject2 {
     public static void main(String[] args) {
-        new StudentPrinter("Rahul", 85).displayStudent();;
+        new StudentPrinter(new Student("Rahul", 85)).displayStudent();
     }
 }
