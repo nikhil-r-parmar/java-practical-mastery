@@ -30,17 +30,26 @@ class Student extends Person {
 class Monitor extends Student {
     private String duty;
 
-    public void setName(String duty) {
-        this.duty= duty;
+    public void setDuty(String duty) {
+        this.duty = duty;
     }
 
-    public String getName() {
+    public String getDuty() {
         return duty;
     }
 }
 
 public class Multilevel {
     public static void main(String[] args) {
+
+        Monitor m = new Monitor();
+        m.setName("Rahul");
+        m.setRollNo(101);
+        m.setDuty("Class Monitor");
+
+        System.out.println("Name: " + m.getName());
+        System.out.println("Roll No: " + m.getRollNo());
+        System.out.println("Duty: " + m.getDuty());
         
     }
 }
