@@ -1,36 +1,36 @@
 
 // The following program works, but its names are poorly chosen. Refactor it using Java naming conventions without changing its behaviour.
 
-class bk {
-    private int i;
-    private int p;
-    static int c = 0;
+class Book {
+    private int bookId;
+    private int bookPages;
+    static int totalBooks = 0;
 
-    bk(int i, int p) {
-        this.i = i;
-        this.p = p;
-        c++;
+    Book(int bookId, int bookPages) {
+        this.bookId = bookId;
+        this.bookPages = bookPages;
+        totalBooks++;
     }
 
-    public int gi() {
-        return i;
+    public int getBookId() {
+        return bookId;
     }
 
-    public int gp() {
-        return p;
+    public int getBookPages() {
+        return bookPages;
     }
 
-    public static int gc() {
-        return c;
+    public static int getTotalBooks() {
+        return totalBooks;
     }
 }
 
-public class namingreview {
+public class NamingReview {
     public static void main(String[] args) {
-        bk b = new bk(501, 240);
+        Book book = new Book(501, 240);
 
-        System.out.println("Book ID: " + b.gi());
-        System.out.println("Pages: " + b.gp());
-        System.out.println("Total Books: " + bk.gc());
+        System.out.println("Book ID: " + book.getBookId());
+        System.out.println("Pages: " + book.getBookPages());
+        System.out.println("Total Books: " + Book.getTotalBooks());
     }
 }
