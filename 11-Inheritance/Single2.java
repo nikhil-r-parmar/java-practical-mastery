@@ -20,6 +20,18 @@ class Employee {
     }
 }
 
+class Manager extends Employee {
+    private String department;
+
+    public void setDept(String department) {
+        this.department = department;
+    }
+
+    public String getDept() {
+        return department;
+    }
+}
+
 public class Single2 {
     public static void main(String[] args) {
         
