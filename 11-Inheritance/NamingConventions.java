@@ -25,7 +25,7 @@ class Book {
 public class NamingConventions {
     public static void main(String[] args) {
 
-        Book b = new Book(101, 9230);
+        Book b = new Book(501, 240);
 
         System.out.println("Book id: " + b.getBookId());
         System.out.println("Page Count: " + b.getPageCount());
