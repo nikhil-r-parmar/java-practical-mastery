@@ -21,6 +21,12 @@ class Product {
 
 public class NamedVsAnonymous {
     public static void main(String[] args) {
+        Product p = new Product("Laptop", 50000);
+        System.out.println(p.getProName());
+        System.out.println(p.getPrice());
+
+        System.out.println(new Product("Mouse", 800).getProName());
+        System.out.println(new Product("Mouse", 800).getPrice());
         
     }
 }
