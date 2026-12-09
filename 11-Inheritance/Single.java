@@ -19,6 +19,18 @@ class Vehicle {
     }
 }
 
+class Car extends Vehicle {
+    private int numberOfDoors;
+
+    public void setNoOfDoors(int doors) {
+        numberOfDoors = doors
+    }
+
+    public int getNoOfDoors() {
+        return numberOfDoors;
+    }
+}
+
 public class Single {
     public static void main(String[] args) {
         
