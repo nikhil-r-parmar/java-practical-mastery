@@ -5,7 +5,7 @@ class Person {
     private String name;
     private int age;
 
-    Person(String name, int age) {
+    public void setDetails(String name, int age) {
         this.name = name;
         this.age = age;
     }
@@ -16,6 +16,18 @@ class Person {
 
     public int getAge() {
         return age;
+    }
+}
+
+class Student extends Person {
+    private int rollNo;
+
+    public void getRollNo(int rollNo) {
+        this.rollNo = rollNo;
+    }
+
+    public int getRollNo() {
+        return rollNo;
     }
 }
 
