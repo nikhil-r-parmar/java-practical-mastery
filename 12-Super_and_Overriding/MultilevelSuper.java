@@ -18,8 +18,8 @@ class Student extends Person {
     private int rollNo;
 
     Student(int rollNo) {
-        this.rollNo = rollNo;
         super("Nikhil");
+        this.rollNo = rollNo;
     }
 
     public int getRollNo() {
@@ -31,8 +31,8 @@ class Monitor extends Student {
     private String duty;
 
     Monitor(String duty) {
-        this.duty = duty;
         super(18);
+        this.duty = duty;
     }
 
     public String getDuty() {
