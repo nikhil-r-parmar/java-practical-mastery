@@ -23,6 +23,18 @@ class Camera extends Device {
     private int megapixels;
 }
 
+class SmartDevice extends Camera {
+    private String deviceName;
+
+    public void setDevice(String device) {
+        deviceName = device;
+    }
+
+    public String getDevice() {
+        return deviceName;
+    }
+}
+
 public class MultipleHybrid {
     public static void main(String[] args) {
         
