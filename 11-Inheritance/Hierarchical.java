@@ -55,7 +55,13 @@ public class Hierarchical {
         s.setPerson("Rahul", 19);
         s.setRollNo(101);
 
-        System.out.println("");
+        System.out.println("Teacher Name: " + t.getName());
+        System.out.println("Teacher age: " + t.getAge());
+        System.out.println("Subject: " + t.getSubject());
+
+        System.out.println("Student Name: " + s.getName());
+        System.out.println("Student Age: " + s.getAge());
+        System.out.println("Roll No: " + s.getRolNo());
 
     }
 }
