@@ -6,14 +6,15 @@
 // - Both fields exist separately.
 
 class Vehicle {
-    private String brand = "Toyota";
+    String brand = "Toyota";
 }
 
 class Car extends Vehicle {
     private String brand = "BMW";
 
     public void displayBrand() {
-        
+        System.out.println("Vehicle Brand: " + super.brand);
+        System.out.println("Car Brand: " + this.brand);
     }
 }
 
