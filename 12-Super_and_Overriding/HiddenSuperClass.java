@@ -5,6 +5,10 @@
 // - this.fieldName accesses the subclass field.
 // - Both fields exist separately.
 
+class Vehicle {
+    private String brand = "Toyota";
+}
+
 public class HiddenSuperClass {
     public static void main(String[] args) {
         
