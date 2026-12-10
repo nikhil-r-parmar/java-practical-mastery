@@ -20,10 +20,22 @@ class Student extends Person {
     Student(int rollNo) {
         this.rollNo = rollNo;
     }
+
+    public int getRollNo() {
+        return rollNo;
+    }
 }
 
 class Monitor extends Student {
-    
+    private String duty;
+
+    Monitor(String duty) {
+        this.duty = duty;
+    }
+
+    public String getDuty() {
+        return duty
+    }
 }
 
 public class MultilevelSuper {
