@@ -15,11 +15,15 @@ class Person {
 }
 
 class Student extends Person {
+    private int rollNo;
 
+    Student(int rollNo) {
+        this.rollNo = rollNo;
+    }
 }
 
 class Monitor extends Student {
-
+    
 }
 
 public class MultilevelSuper {
