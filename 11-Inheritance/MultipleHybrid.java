@@ -10,7 +10,7 @@ class Device {
         this.brand = brand;
     }
 
-    public String setBrand() {
+    public String getBrand() {
         return brand;
     }
 }
@@ -56,6 +56,16 @@ public class MultipleHybrid {
         Phone p = new Phone();
         Camera c = new Camera();
         SmartDevice smartD = new SmartDevice();
+
+        p.setBrand("Apple");
+        p.setNumber(85111);
+        c.setMP(50);
+        smartD.setDevice("17 Pro");
+
+        System.out.println("Device Name: " + smartD.getDevice());
+        System.out.println("Brand Name: " + smartD.getBrand());
+        System.out.println("Phone Number: " + p.getPhoneNumber());
+        System.out.println("Megapixel: " + smartD.getMP());
 
 
     }
