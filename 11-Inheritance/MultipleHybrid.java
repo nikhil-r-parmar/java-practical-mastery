@@ -17,10 +17,26 @@ class Device {
 
 class Phone extends Device {
     private int phoneNumber;
+
+    public void setNumber(int phoneNumber) {
+        this.phoneNumber = phoneNumber;
+    }
+
+    public int getPhoneNumber() {
+        return phoneNumber;
+    }
 }
 
 class Camera extends Device {
     private int megapixels;
+
+    public void setMP(int megapixels) {
+        this.megapixels = megapixels;
+    }
+
+    public int getMP() {
+        return megapixels;
+    }
 }
 
 class SmartDevice extends Camera {
@@ -37,6 +53,10 @@ class SmartDevice extends Camera {
 
 public class MultipleHybrid {
     public static void main(String[] args) {
-        
+        Phone p = new Phone();
+        Camera c = new Camera();
+        SmartDevice smartD = new SmartDevice();
+
+
     }
 }
