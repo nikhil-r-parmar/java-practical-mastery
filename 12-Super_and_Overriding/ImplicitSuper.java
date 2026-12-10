@@ -5,7 +5,13 @@
 // - If the superclass has no matching no-argument constructor, compilation fails.
 // - The superclass constructor executes before the subclass constructor body.
 
+class Device {
 
+}
+
+class Laptop extends Device {
+    
+}
 
 public class ImplicitSuper {
     public static void main(String[] args) {
