@@ -46,6 +46,16 @@ class Student extends Person {
 
 public class Hierarchical {
     public static void main(String[] args) {
-        
+        Teacher t = new Teacher();
+        Student s = new Student();
+
+        t.setPerson("Amit", 35);
+        t.setSubject("Java");
+
+        s.setPerson("Rahul", 19);
+        s.setRollNo(101);
+
+        System.out.println("");
+
     }
 }
