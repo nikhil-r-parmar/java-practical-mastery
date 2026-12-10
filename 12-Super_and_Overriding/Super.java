@@ -8,7 +8,7 @@ class Person {
     private String name;
     private int age;
 
-    public void setPerson(String name, int age) {
+    Person(String name, int age) {
         this.name = name;
         this.age = age;
     }
@@ -19,6 +19,19 @@ class Person {
 
     public int getAge() {
         return age;
+    }
+}
+
+class Student extends Person {
+    private int rollNo;
+
+    Student(int rollNo) {
+        super("Rahul", 19);
+        this.rollNo = rollNo;
+    }
+
+    public int getRollNo() {
+        return rollNo;
     }
 }
 
