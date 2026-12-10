@@ -20,6 +20,6 @@ class Laptop extends Device {
 
 public class ImplicitSuper {
     public static void main(String[] args) {
-        
+        new Laptop();
     }
 }
