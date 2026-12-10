@@ -9,6 +9,14 @@ class Vehicle {
     private String brand = "Toyota";
 }
 
+class Car extends Vehicle {
+    private String brand = "BMW";
+
+    public void displayBrand() {
+        
+    }
+}
+
 public class HiddenSuperClass {
     public static void main(String[] args) {
         
