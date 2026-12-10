@@ -6,11 +6,14 @@
 // - The superclass constructor executes before the subclass constructor body.
 
 class Device {
+    Device() {
+        System.out.println("Device Constructor");
+    }
 
 }
 
 class Laptop extends Device {
-    
+
 }
 
 public class ImplicitSuper {
