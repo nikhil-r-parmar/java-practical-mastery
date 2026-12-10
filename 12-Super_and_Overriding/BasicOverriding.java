@@ -5,6 +5,12 @@
 // - The subclass method replaces the inherited method's implementation when called on that subclass object.
 // - Use @Override to mark the method as an override.
 
+class Animal {
+    public void makeSound() {
+        System.out.println("Animal makes sound");
+    }
+}
+
 public class BasicOverriding {
     public static void main(String[] args) {
         
