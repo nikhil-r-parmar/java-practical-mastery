@@ -32,6 +32,18 @@ class Teacher extends Person {
     }
 }
 
+class Student extends Person {
+    private int rollNo;
+
+    public void setRollNo(int rollNo) {
+        this.rollNo = rollNo;
+    }
+
+    public int getRolNo() {
+        return rollNo;
+    }
+}
+
 public class Hierarchical {
     public static void main(String[] args) {
         
