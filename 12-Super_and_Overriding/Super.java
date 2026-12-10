@@ -37,6 +37,10 @@ class Student extends Person {
 
 public class Super {
     public static void main(String[] args) {
-        
+        Student s = new Student(101);
+
+        System.out.println("Name: " + s.getName());
+        System.out.println("Age: " + s.getAge());
+        System.out.println("Roll No: " + s.getRollNo());
     }
 }
