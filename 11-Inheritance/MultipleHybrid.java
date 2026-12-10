@@ -15,6 +15,14 @@ class Device {
     }
 }
 
+class Phone extends Device {
+    private int phoneNumber;
+}
+
+class Camera extends Device {
+    private int megapixels;
+}
+
 public class MultipleHybrid {
     public static void main(String[] args) {
         
