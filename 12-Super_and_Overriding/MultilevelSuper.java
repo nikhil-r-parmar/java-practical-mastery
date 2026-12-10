@@ -19,6 +19,7 @@ class Student extends Person {
 
     Student(int rollNo) {
         this.rollNo = rollNo;
+        super("Nikhil");
     }
 
     public int getRollNo() {
@@ -31,15 +32,21 @@ class Monitor extends Student {
 
     Monitor(String duty) {
         this.duty = duty;
+        super(18);
     }
 
     public String getDuty() {
-        return duty
+        return duty;
     }
 }
 
 public class MultilevelSuper {
     public static void main(String[] args) {
-        
+        Monitor monitor = new Monitor("Class Monitor");
+
+        System.out.println("Name: " + monitor.getName());
+        System.out.println("Roll No: " + monitor.getRollNo());
+        System.out.println("Duty: " + monitor.getDuty());
+
     }
 }
