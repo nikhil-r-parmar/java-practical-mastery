@@ -17,6 +17,7 @@ class Employee extends Person {
 
 public class SuperMethod {
     public static void main(String[] args) {
-        
+        Employee emp = new Employee();
+        emp.display();
     }
 }
