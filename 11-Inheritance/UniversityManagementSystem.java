@@ -6,10 +6,12 @@
 class Person {
     private String name;
     private int age;
+    static int totalPeople = 0;
 
     Person(String name, int age) {
         this.name = name;
         this.age = age;
+        totalPeople++;
     }
 
     public String getName() {
@@ -31,18 +33,21 @@ class Person {
 // student class that handles person's student related details.
 class Student extends Person {
     private int rollNo;
+    private int marks;
 
-    Student(int rollNo, String name, int age) {
+    Student(int rollNo, int marks, String name, int age) {
         super(name, age);
         this.rollNo = rollNo;
+        this.marks = marks;
     }
 
     @Override
     public void displayDetails() {
+        super.displayDetails();
         System.out.println("Roll No: " + rollNo);
     }
 
-    public String calculateResult(int marks) {
+    public String calculateResult() {
         if(marks >= 33) {
             return "Pass";
         } else {
@@ -61,8 +66,8 @@ class Student extends Person {
 class Monitor extends Student {
     private String responsibility;
 
-    Monitor(String responsibility, int rollNo, String name, int age) {
-        super(rollNo, name, age);
+    Monitor(String responsibility, int rollNo, int marks, String name, int age) {
+        super(rollNo, marks, name, age);
         this.responsibility = responsibility;
     }
 
@@ -94,5 +99,17 @@ class Teacher extends Person {
 public class UniversityManagementSystem {
     public static void main(String[] args) {
 
+
+        Student student = new Student(101, "Rahul", 19);
+        System.out.println("Result: " + student.calculateResult(75));
+        System.out.println("Total Marks: " + student.calculateResult(75, 85));
+
+        Monitor monitor = new Monitor("Class Monitor", 102, "Amit", 20);
+        monitor.calculateResult(85);
+
+        Teacher teacher = new Teacher("Java", "Neha", 30);
+        teacher.displayDetails();
+
+        
     }
 }
