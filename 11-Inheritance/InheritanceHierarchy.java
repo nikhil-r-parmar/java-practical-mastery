@@ -32,13 +32,33 @@ class Developer extends Employee {
 
     @Override
     public int calculateSalary() {
+        return 50000;
+    }
+
+    @Override
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println("Department: " + programmingLanguage);
+    }
+}
+
+class Manager extends Employee {
+    private String department;
+
+    Manager(String department) {
+        super("Amit", 102);
+        this.department = department;
+    }
+
+    @Override
+    public int calculateSalary() {
         return 35000;
     }
 
     @Override
     public void displayDetails() {
         super.displayDetails();
-        System.out.println("Programming Language: " + programmingLanguage);
+        System.out.println("Department: " + department);
     }
 }
 
