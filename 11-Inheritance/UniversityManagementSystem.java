@@ -21,7 +21,7 @@ class Person {
     }
 
     public void displayDetails() {
-        System.out.println("Name: " + name);
+        System.out.println("\nName: " + name);
         System.out.println("Age: " + age);
     }
 
@@ -42,6 +42,23 @@ class Student extends Person {
         System.out.println("Roll No: " + rollNo);
     }
 
+}
+
+
+// monitor class that handles student's details about monitor responsibility
+class Monitor extends Student {
+    private String responsibility;
+
+    Monitor(String responsibility, int rollNo, String name, int age) {
+        super(rollNo, name, age);
+        this.responsibility = responsibility;
+    }
+
+    @Override
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println("Responsibility: " + responsibility);
+    }
 }
 
 
