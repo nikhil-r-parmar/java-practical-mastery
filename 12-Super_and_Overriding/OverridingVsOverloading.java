@@ -22,7 +22,7 @@ public class OverridingVsOverloading {
     public static void main(String[] args) {
         ScientificCalculator sc = new ScientificCalculator();
 
-        System.out.println("Cube: " + sc.calculate(18));
-        System.out.println("Sum: " + sc.calculate(18, 45));
+        System.out.println("Cube: " + sc.calculate(3));
+        System.out.println("Sum: " + sc.calculate(9, 6));
     }
 }
