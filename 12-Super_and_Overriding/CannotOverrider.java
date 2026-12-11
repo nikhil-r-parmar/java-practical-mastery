@@ -18,8 +18,16 @@ class Parent {
     }
 }
 
+class Child extends Parent {
+    Child() {
+        System.out.println("Child Constructor");
+
+    }
+}
+
 public class CannotOverrider {
     public static void main(String[] args) {
-        
+        Child c = new Child();
+        Child.showMessage();
     }
 }
