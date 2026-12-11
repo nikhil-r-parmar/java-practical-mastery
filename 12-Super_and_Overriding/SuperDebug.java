@@ -23,12 +23,12 @@ class SavingsAccount extends Account {
     private int interest;
 
     SavingsAccount(int balance, int interest) {
-        this.interest = interest;
         super(balance);
+        this.interest = interest;
     }
 
     @Override
-    private int calculateInterest() {
+    public int calculateInterest() {
         return interest;
     }
 
