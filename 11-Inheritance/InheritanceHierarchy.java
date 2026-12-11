@@ -65,6 +65,10 @@ class Manager extends Employee {
 
 public class InheritanceHierarchy {
     public static void main(String[] args) {
+        Developer dev = new Developer("Java");
+        dev.displayDetails();
 
+        Manager man = new Manager("IT");
+        man.displayDetails();
     }
 }
