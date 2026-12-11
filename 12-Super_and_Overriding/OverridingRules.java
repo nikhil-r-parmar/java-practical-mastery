@@ -2,7 +2,7 @@
 // Create a BankAccount superclass and a SavingsAccount subclass.
 
 class BankAccount {
-    private int calculateInterest() {
+    public int calculateInterest() {
         return 4;
     }
 }
@@ -16,6 +16,9 @@ class SavingAccount extends BankAccount {
 
 public class OverridingRules {
     public static void main(String[] args) {
+        SavingAccount s = new SavingAccount();
+
+        System.out.println("Interest Rate: " + s.calculateInterest());
         
     }
 }
