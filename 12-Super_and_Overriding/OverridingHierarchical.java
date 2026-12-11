@@ -22,6 +22,10 @@ class Bike extends Vehicle {
 
 public class OverridingHierarchical {
     public static void main(String[] args) {
-        
+        Car c = new Car();
+        Bike b = new Bike();
+
+        c.start();
+        b.start();
     }
 }
