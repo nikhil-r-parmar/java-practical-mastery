@@ -47,7 +47,7 @@ class Student extends Person {
         System.out.println("Roll No: " + rollNo);
     }
 
-    public String calculateResult() {
+    public String calculateResult(int marks) {
         if(marks >= 33) {
             return "Pass";
         } else {
@@ -95,20 +95,30 @@ class Teacher extends Person {
     }
 }
 
+class Anonymous {
+    public void AnonymousMethod() {
+        System.out.println("Anonymous Object Created...");
+    }
+}
+
 
 public class UniversityManagementSystem {
     public static void main(String[] args) {
 
+        new Anonymous().AnonymousMethod();
 
-        Student student = new Student(101, "Rahul", 19);
+        Student student = new Student(101, 75, "Rahul", 19);
+        student.displayDetails();
         System.out.println("Result: " + student.calculateResult(75));
         System.out.println("Total Marks: " + student.calculateResult(75, 85));
 
-        Monitor monitor = new Monitor("Class Monitor", 102, "Amit", 20);
-        monitor.calculateResult(85);
+        Monitor monitor = new Monitor("Class Monitor", 102, 85, "Amit", 20);
+        monitor.displayDetails();
 
         Teacher teacher = new Teacher("Java", "Neha", 30);
         teacher.displayDetails();
+
+        System.out.println("Total People: " + Person.totalPeople);
 
         
     }
