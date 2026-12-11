@@ -42,6 +42,18 @@ class Student extends Person {
         System.out.println("Roll No: " + rollNo);
     }
 
+    public String calculateResult(int marks) {
+        if(marks >= 33) {
+            return "Pass";
+        } else {
+            return "Fail";
+        }
+    }
+
+    public int calculateResult(int marks1, int marks2){
+        return marks1 + marks2;
+    }
+
 }
 
 
@@ -62,6 +74,7 @@ class Monitor extends Student {
 }
 
 
+// class that handles details about teacher subjects.
 class Teacher extends Person {
     private String subject;
 
