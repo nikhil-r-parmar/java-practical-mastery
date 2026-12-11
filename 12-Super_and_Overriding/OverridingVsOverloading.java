@@ -20,6 +20,9 @@ class ScientificCalculator extends Calculator {
 
 public class OverridingVsOverloading {
     public static void main(String[] args) {
-        
+        ScientificCalculator sc = new ScientificCalculator();
+
+        System.out.println("Cube: " + sc.calculate(18));
+        System.out.println("Sum: " + sc.calculate(18, 45));
     }
 }
