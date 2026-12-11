@@ -62,6 +62,22 @@ class Monitor extends Student {
 }
 
 
+class Teacher extends Person {
+    private String subject;
+
+    Teacher(String subject, String name, int age) {
+        super(name, age);
+        this.subject = subject;
+    }
+
+    @Override
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println("Subject: " + subject);
+    }
+}
+
+
 public class UniversityManagementSystem {
     public static void main(String[] args) {
 
