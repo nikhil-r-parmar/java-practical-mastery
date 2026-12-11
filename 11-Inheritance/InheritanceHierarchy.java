@@ -21,6 +21,28 @@ class Employee {
     }
 }
 
+
+class Developer extends Employee {
+    private String programmingLanguage;
+
+    Developer(String programmingLanguage) {
+        super("Rahul", 101);
+        this.programmingLanguage = programmingLanguage;
+    }
+
+    @Override
+    public int calculateSalary() {
+        return 35000;
+    }
+
+    @Override
+    public void displayDetails() {
+        super.displayDetails();
+        System.out.println("Programming Language: " + programmingLanguage);
+    }
+}
+
+
 public class InheritanceHierarchy {
     public static void main(String[] args) {
 
