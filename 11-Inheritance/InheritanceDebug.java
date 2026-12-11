@@ -1,3 +1,6 @@
+
+// Identify and fix the errors without changing the intended behaviour.
+
 class Person {
     private String name;
 
@@ -10,7 +13,7 @@ class Person {
     }
 }
 
-class Student {
+class Student extends Person {
     private int rollNo;
 
     public void setRollNo(int rollNo) {
@@ -24,8 +27,8 @@ class Student {
 
 class Monitor extends Student {
     public void display() {
-        System.out.println(name);
-        System.out.println(getRollNo());
+        System.out.println("Name: " + getName());
+        System.out.println("Roll No: " + getRollNo());
     }
 }
 
