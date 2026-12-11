@@ -12,6 +12,10 @@ class ScientificCalculator extends Calculator {
     public int calculate(int number) {
         return number*number*number;
     }
+
+    public int calculate(int firstNumber, int secondNumber) {
+        return firstNumber+secondNumber;
+    }
 }
 
 public class OverridingVsOverloading {
