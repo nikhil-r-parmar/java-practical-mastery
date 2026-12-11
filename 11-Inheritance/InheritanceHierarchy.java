@@ -9,6 +9,16 @@ class Employee {
         this.name = name;
         this.employeeId = employeeId;
     }
+
+    public void displayDetails() {
+        System.out.println("Employee Name: " + name);
+        System.out.println("Employee Id: " + employeeId);
+
+    }
+
+    public int calculateSalary() {
+        return 20000;
+    }
 }
 
 public class InheritanceHierarchy {
