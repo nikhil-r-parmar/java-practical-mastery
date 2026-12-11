@@ -25,7 +25,7 @@ class Child extends Parent {
     }
 }
 
-public class CannotOverrider {
+public class CannotOverride {
     public static void main(String[] args) {
         Child c = new Child();
         Child.showMessage();
