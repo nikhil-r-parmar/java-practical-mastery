@@ -11,7 +11,7 @@ class Employee {
     }
 
     public void displayDetails() {
-        System.out.println("Employee Name: " + name);
+        System.out.println("\nName: " + name);
         System.out.println("Employee Id: " + employeeId);
 
     }
@@ -32,13 +32,13 @@ class Developer extends Employee {
 
     @Override
     public int calculateSalary() {
-        return 50000;
+        return 35000;
     }
 
     @Override
     public void displayDetails() {
         super.displayDetails();
-        System.out.println("Department: " + programmingLanguage);
+        System.out.println("Programming Language: " + programmingLanguage);
     }
 }
 
@@ -52,7 +52,7 @@ class Manager extends Employee {
 
     @Override
     public int calculateSalary() {
-        return 35000;
+        return 50000;
     }
 
     @Override
@@ -67,8 +67,11 @@ public class InheritanceHierarchy {
     public static void main(String[] args) {
         Developer dev = new Developer("Java");
         dev.displayDetails();
+        System.out.println("Salary: " + dev.calculateSalary());
 
         Manager man = new Manager("IT");
         man.displayDetails();
+        System.out.println("Salary: " + man.calculateSalary());
+
     }
 }
