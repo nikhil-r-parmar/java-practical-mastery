@@ -1,11 +1,11 @@
 
 package com.college.student;
 
-class StudentRecord {
+public class StudentRecord {
     private String name;
     private int rollNo;
 
-    StudentRecord(String name, int rollNo){
+    public StudentRecord(String name, int rollNo){
         this.name = name;
         this.rollNo = rollNo;
     }
